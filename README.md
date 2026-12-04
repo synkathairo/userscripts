@@ -1,6 +1,6 @@
 # userscripts
 
-a collection of useful userscripts
+a collection of useful userscripts, to be used with a [userscript manager](https://violentmonkey.github.io/)
 
 ## See also
 
